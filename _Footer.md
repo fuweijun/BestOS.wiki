@@ -1,0 +1,1 @@
+© 2019 [BestOS](https://www.bestos.cn). All Rights Reserved.
